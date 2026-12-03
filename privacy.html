@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy · 개인정보처리방침 — Radio Traveler (라디오 여행자)</title>
+  <meta
+    name="description"
+    content="Radio Traveler (com.lightradio.app) Privacy Policy and Android permission disclosure (Effective Date: 2026-12-04)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --ground: #f5f6f3;
+      --bench: #eceee8;
+      --plate: #ffffff;
+      --ink: #14191e;
+      --muted: #475259;
+      --line: #d4d8cf;
+      --line-strong: #9ca598;
+      --emerald: #0b6e4f;
+      --emerald-tint: #e7f4ee;
+      --cobalt: #154c9b;
+      --sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--ground);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      background: var(--ground);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.75;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: var(--ink);
+      color: var(--ground);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--cobalt);
+      outline-offset: 2px;
+    }
+
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: var(--ground); }
+    ::-webkit-scrollbar-thumb { background: #b9c0b5; border: 2px solid var(--ground); }
+
+    code, .mono {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    code {
+      font-size: 0.875em;
+      background: var(--bench);
+      border: 1px solid var(--line);
+      padding: 1px 5px;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--ground);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 32px;
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      display: block;
+      border: 1px solid var(--line-strong);
+    }
+
+    .top-nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .top-nav a {
+      color: inherit;
+      text-decoration: none;
+      padding: 6px 0;
+      border-bottom: 1px solid transparent;
+    }
+
+    .top-nav a:hover {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+
+    .top-nav a[aria-current="page"] {
+      color: var(--ink);
+      font-weight: 700;
+      border-bottom-color: var(--emerald);
+    }
+
+    .doc-shell {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 36px 32px 72px;
+      display: grid;
+      grid-template-columns: 268px minmax(0, 1fr);
+      gap: 36px;
+      align-items: start;
+    }
+
+    .toc-rail {
+      position: sticky;
+      top: 88px;
+      border: 1px solid var(--line);
+      background: var(--plate);
+      padding: 20px;
+      font-size: 13px;
+    }
+
+    .toc-meta {
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .toc-meta .pkg-line {
+      white-space: nowrap;
+      display: block;
+    }
+
+    .toc-meta strong {
+      display: block;
+      color: var(--emerald);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .toc-group {
+      margin-top: 16px;
+    }
+
+    .toc-group-title {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .toc-list li {
+      margin: 4px 0;
+    }
+
+    .toc-list a {
+      display: inline-block;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 3px 0;
+      border-bottom: 1px solid transparent;
+    }
+
+    .toc-list a:hover {
+      color: var(--ink);
+      border-bottom-color: var(--cobalt);
+    }
+
+    .doc-column {
+      background: var(--plate);
+      border: 1px solid var(--line);
+      padding: 44px 48px;
+    }
+
+    .doc-measure {
+      max-width: 66ch;
+    }
+
+    .doc-header {
+      padding-bottom: 24px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .doc-header h1 {
+      margin: 0;
+      font-size: clamp(26px, 2.8vw, 34px);
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .meta-strip {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .lang-bar {
+      margin-top: 18px;
+      display: inline-flex;
+      border: 1px solid var(--line-strong);
+      background: var(--ground);
+    }
+
+    .lang-bar a {
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      border-right: 1px solid var(--line-strong);
+    }
+
+    .lang-bar a:last-child { border-right: 0; }
+    .lang-bar a:hover { background: var(--plate); }
+
+    section {
+      padding-top: 32px;
+      scroll-margin-top: 76px;
+    }
+
+    h2 {
+      margin: 34px 0 12px;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ink);
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 84px;
+    }
+
+    section > h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+
+    ul {
+      margin: 8px 0 18px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin: 8px 0;
+      color: var(--ink);
+    }
+
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--line);
+      margin: 14px 0 22px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .perm-table th,
+    .perm-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .perm-table th {
+      background: var(--bench);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .perm-table tr:last-child td { border-bottom: 0; }
+    .perm-table th:last-child,
+    .perm-table td:last-child { border-right: 0; }
+
+    .toc-rail,
+    .doc-column,
+    .doc-measure {
+      min-width: 0;
+    }
+
+    .perm-table th:first-child,
+    .perm-table td:first-child {
+      min-width: 170px;
+    }
+
+    .perm-table code {
+      overflow-wrap: normal;
+      white-space: nowrap;
+    }
+
+    .contact-callout {
+      margin: 16px 0 0;
+      padding: 14px 18px;
+      border: 1px solid var(--emerald);
+      background: var(--emerald-tint);
+      font-size: 15px;
+    }
+
+    .contact-callout a {
+      color: var(--ink);
+      font-family: var(--mono);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid var(--emerald);
+    }
+
+    .section-divider {
+      border: 0;
+      border-top: 2px solid var(--ink);
+      margin: 48px 0 12px;
+    }
+
+    .doc-footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: var(--sans);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      .topbar { position: static; }
+      .doc-shell {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px 16px 48px;
+      }
+      .doc-column {
+        order: 1;
+        padding: 24px 18px;
+      }
+      .toc-rail {
+        order: 2;
+        position: static;
+      }
+      .topbar-inner {
+        padding: 10px 16px;
+        gap: 10px;
+      }
+      .perm-table {
+        border: 0;
+        border-top: 1px solid var(--line);
+      }
+      .perm-table thead {
+        display: none;
+      }
+      .perm-table,
+      .perm-table tbody,
+      .perm-table tr,
+      .perm-table td {
+        display: block;
+        width: 100%;
+      }
+      .perm-table tr {
+        border-bottom: 1px solid var(--line);
+        padding: 12px 0;
+      }
+      .perm-table td {
+        border: 0;
+        padding: 3px 0;
+      }
+      .perm-table th:first-child,
+      .perm-table td:first-child {
+        min-width: 0;
+      }
+      .perm-table td:nth-child(2) {
+        font-family: var(--mono);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .perm-table code {
+        white-space: normal;
+        overflow-wrap: anywhere;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <svg class="brand-icon" viewBox="0 0 108 108" width="28" height="28" aria-hidden="true">
+          <rect width="108" height="108" fill="#14191e" />
+          <circle cx="54" cy="56" r="30" fill="none" stroke="#6ee7b7" stroke-width="3" />
+          <ellipse cx="54" cy="56" rx="14" ry="30" fill="none" stroke="#a7f3d0" stroke-width="2" />
+          <line x1="24" y1="56" x2="84" y2="56" stroke="#a7f3d0" stroke-width="2" />
+          <path d="M40,22A22,22 0,0 1,68 22" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+          <path d="M46,28A13,13 0,0 1,62 28" fill="none" stroke="#fcd34d" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="54" cy="34" r="2.5" fill="#f5f6f3" />
+        </svg>
+        <span>Radio Traveler · 라디오 여행자</span>
+      </a>
+      <nav class="top-nav" aria-label="Document navigation">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="#en">English</a>
+        <a href="#ko">한국어</a>
+        <a href="mailto:yusu.kang@gmail.com">yusu.kang@gmail.com</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="doc-shell">
+    <aside class="toc-rail" aria-label="Contents">
+      <div class="toc-meta">
+        <strong>DATA COLLECTED: NONE</strong>
+        <span class="pkg-line">com.lightradio.app</span>
+        <span>DEVELOPER: WindyFlow</span><br />
+        <span>EFFECTIVE: 2026-12-04</span>
+      </div>
+
+      <div class="toc-group" lang="en">
+        <div class="toc-group-title">ENGLISH (#en)</div>
+        <ul class="toc-list">
+          <li><a href="#en-1">1. No Collection or Sharing</a></li>
+          <li><a href="#en-2">2. On-Device Local Storage</a></li>
+          <li><a href="#en-3">3. External Network Requests</a></li>
+          <li><a href="#en-4">4. Permissions Used</a></li>
+          <li><a href="#en-5">5. Control, Deletion &amp; Children</a></li>
+          <li><a href="#en-6">6. Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="toc-group" lang="ko">
+        <div class="toc-group-title">한국어 (#ko)</div>
+        <ul class="toc-list">
+          <li><a href="#ko-1">1. 수집 및 제3자 제공 없음</a></li>
+          <li><a href="#ko-2">2. 기기 내 로컬 저장 정보</a></li>
+          <li><a href="#ko-3">3. 외부 네트워크 요청</a></li>
+          <li><a href="#ko-4">4. 앱 권한 사용 목적</a></li>
+          <li><a href="#ko-5">5. 데이터 삭제 및 아동 보호</a></li>
+          <li><a href="#ko-6">6. 문의처</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="doc-column">
+      <div class="doc-measure">
+        <header class="doc-header">
+          <h1>Radio Traveler (라디오 여행자) Privacy Policy</h1>
+          <div class="meta-strip">
+            <span>개인정보처리방침</span>
+            <span>Package: <code>com.lightradio.app</code></span>
+            <span>Developer: WindyFlow</span>
+            <span>Effective Date: 2026-12-04</span>
+          </div>
+          <nav class="lang-bar" aria-label="Jump to language section">
+            <a href="#en">English Text (#en)</a>
+            <a href="#ko">한국어 전문 (#ko)</a>
+          </nav>
+        </header>
+
+        <section id="en" lang="en">
+          <h2 id="en-1">1. No Personal Data Collection or Sharing</h2>
+          <p>
+            <strong>Radio Traveler</strong> (<code>com.lightradio.app</code>, developed by <strong>WindyFlow</strong>)
+            does not require account registration and does not include advertising SDKs, analytics trackers,
+            or developer-operated backend servers. The app does not collect, store on external servers, sell,
+            or share any personal information (such as your name, email address, precise GPS location, contacts,
+            or advertising ID).
+          </p>
+
+          <h2 id="en-2">2. On-Device Local Storage</h2>
+          <ul>
+            <li>
+              <strong>Preferences &amp; Listening History</strong>: Your favorite radio stations, recently played history,
+              custom stream URLs, UI language (<code>EN</code>/<code>KO</code>), theme, and globe auto-rotation preferences
+              are stored strictly on your device using Android Jetpack DataStore.
+            </li>
+            <li>
+              <strong>World Radio Passport Stamps</strong>: Country entry stamps, visit counts, and great-circle flight routes
+              earned while listening are saved locally on your device only.
+            </li>
+          </ul>
+
+          <h2 id="en-3">3. Direct External Network Requests</h2>
+          <p>
+            To stream live radio and display world context without a developer relay server, the app sends direct
+            network requests from your device to the following public services:
+          </p>
+          <ul>
+            <li>
+              <strong>Radio Browser API</strong> (<code>de1/nl1/at1/fr1.api.radio-browser.info</code>):
+              Used to search and retrieve public internet radio station directories.
+            </li>
+            <li>
+              <strong>Open-Meteo API</strong> (<code>api.open-meteo.com</code>):
+              Used to display approximate weather using non-GPS coarse coordinates (derived from station region or
+              system timezone/locale). The app never requests or accesses Android GPS/Location permissions.
+            </li>
+            <li>
+              <strong>User-Selected Radio Broadcasters</strong>:
+              Live audio streams (HTTP/HTTPS/HLS) and station icons are fetched directly from each broadcaster's server.
+              As inherent to internet streaming, the broadcaster receives your IP address and standard HTTP headers
+              according to that broadcaster's own privacy policy.
+            </li>
+          </ul>
+
+          <h2 id="en-4">4. Permissions Used</h2>
+          <table class="perm-table">
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>OS Scope</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>All versions</td>
+                <td>Connects to Radio Browser mirrors, Open-Meteo weather API, and user-selected live radio audio streams.</td>
+              </tr>
+              <tr>
+                <td><code>FOREGROUND_SERVICE</code><br /><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+                <td>Android 8.0+ / 14+</td>
+                <td>Maintains continuous live radio playback in the background via Android Media3 <code>MediaSessionService</code>.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Android 13+</td>
+                <td>Displays the persistent media playback notification with station info and Play/Pause/Stop controls.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            The app does <strong>not</strong> declare Location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>),
+            Camera, Microphone, Contacts, or Advertising ID permissions.
+          </p>
+
+          <h2 id="en-5">5. User Control, Data Deletion &amp; Children's Privacy</h2>
+          <p>
+            You can remove favorites, custom stations, or passport data at any time, or delete all local app data
+            via Android Settings (App Info &rarr; Storage &rarr; Clear Storage) or by uninstalling the app.
+          </p>
+          <p>
+            Because Radio Traveler plays live, unmoderated third-party radio broadcasts from around the world,
+            the app is intended for general audiences aged 13 and older and is not directed to children under 13.
+          </p>
+
+          <h2 id="en-6">6. Contact</h2>
+          <p>If you have any questions about this Privacy Policy, please contact the developer:</p>
+          <div class="contact-callout">
+            Developer: <strong>WindyFlow</strong><br />
+            Email: <a href="mailto:yusu.kang@gmail.com">yusu.kang@gmail.com</a>
+          </div>
+        </section>
+
+        <hr class="section-divider" />
+
+        <section id="ko" lang="ko">
+          <h2 id="ko-1">1. 개인정보 수집 및 제3자 제공 없음 (한국어)</h2>
+          <p>
+            <strong>라디오 여행자 (Radio Traveler)</strong>(<code>com.lightradio.app</code>, 개발자 <strong>WindyFlow</strong>)는
+            회원 가입이나 로그인 기능을 제공하지 않으며, 광고 SDK, 분석 도구(Analytics), 개발자 운영 중계 서버를 포함하지 않습니다.
+            앱은 사용자의 이름, 이메일, 정밀 위치(GPS), 연락처, 광고 ID 등 어떠한 개인정보도 수집·외부 저장·판매·제3자 제공하지 않습니다.
+          </p>
+
+          <h2 id="ko-2">2. 기기 내 로컬 저장 정보</h2>
+          <ul>
+            <li>
+              <strong>앱 설정 및 청취 기록</strong>: 즐겨찾기 방송국, 최근 재생 목록, 사용자 추가 스트림 URL,
+              표시 언어(<code>EN</code>/<code>KO</code>), 테마 및 지구본 자동 회전 설정은
+              Android Jetpack DataStore를 통해 사용자 기기 내부에만 저장됩니다.
+            </li>
+            <li>
+              <strong>라디오 여권 스탬프</strong>: 방송 청취를 통해 획득한 국가별 입국 스탬프, 방문 횟수,
+              비행 항로 기록은 기기 내부에만 로컬 보관됩니다.
+            </li>
+          </ul>
+
+          <h2 id="ko-3">3. 외부 네트워크 요청</h2>
+          <p>
+            중계 서버 없이 라이브 라디오 재생과 현지 정보를 제공하기 위해, 앱은 기기에서 아래 공개 서비스로 직접 요청을 보냅니다.
+          </p>
+          <ul>
+            <li>
+              <strong>Radio Browser API</strong> (<code>de1/nl1/at1/fr1.api.radio-browser.info</code>):
+              전 세계 공개 인터넷 라디오 방송국 목록을 검색·조회하기 위해 사용합니다.
+            </li>
+            <li>
+              <strong>Open-Meteo API</strong> (<code>api.open-meteo.com</code>):
+              GPS 위치 권한 없이 방송국 지역 또는 시스템 시간대·로케일 기반 대략적 좌표를 사용하여 날씨 정보를 표시합니다.
+            </li>
+            <li>
+              <strong>사용자 선택 라디오 방송사 서버</strong>:
+              라이브 오디오 스트림(HTTP/HTTPS/HLS) 및 방송국 아이콘을 방송사 서버에서 직접 수신합니다.
+              일반적인 인터넷 스트리밍 특성상 기기의 IP 주소 및 기본 HTTP 헤더가 해당 방송사 서버에 전달될 수 있으며,
+              이는 각 방송사의 개인정보처리방침을 따릅니다.
+            </li>
+          </ul>
+
+          <h2 id="ko-4">4. 앱 권한 사용 목적</h2>
+          <table class="perm-table">
+            <thead>
+              <tr>
+                <th>Android 권한</th>
+                <th>적용 대상</th>
+                <th>사용 목적 및 범위</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code></td>
+                <td>전체</td>
+                <td>Radio Browser 방송국 디렉터리, Open-Meteo 날씨 API 및 사용자가 선택한 라이브 라디오 스트림 연결에 사용합니다.</td>
+              </tr>
+              <tr>
+                <td><code>FOREGROUND_SERVICE</code><br /><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+                <td>Android 8.0+ / 14+</td>
+                <td>화면이 꺼지거나 백그라운드 전환 시에도 Media3 <code>MediaSessionService</code>를 통해 라디오 재생을 유지합니다.</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Android 13+</td>
+                <td>현재 재생 중인 방송 정보 및 재생/일시정지/중지 컨트롤이 포함된 미디어 알림을 표시합니다.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            앱은 위치(<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>), 카메라, 마이크, 연락처,
+            광고 ID 권한을 일절 요청하지 않습니다.
+          </p>
+
+          <h2 id="ko-5">5. 이용자의 데이터 삭제 및 아동 개인정보 보호</h2>
+          <p>
+            사용자는 언제든지 Android 설정(앱 정보 &rarr; 저장공간 &rarr; 데이터 삭제) 또는 앱 제거를 통해
+            기기에 저장된 모든 로컬 데이터를 즉시 삭제할 수 있습니다.
+          </p>
+          <p>
+            본 앱은 전 세계 제3자 라이브 라디오 방송을 직접 수신하므로 만 13세 이상 일반 이용자를 대상으로 하며,
+            만 13세 미만 아동을 대상으로 하지 않습니다.
+          </p>
+
+          <h2 id="ko-6">6. 문의처</h2>
+          <p>본 개인정보처리방침에 대한 문의는 아래 개발자 이메일로 연락해 주세요.</p>
+          <div class="contact-callout">
+            개발자: <strong>WindyFlow</strong><br />
+            이메일: <a href="mailto:yusu.kang@gmail.com">yusu.kang@gmail.com</a>
+          </div>
+        </section>
+
+        <footer class="doc-footer">
+          <span>Effective Date: 2026-12-04 · Radio Traveler (WindyFlow)</span>
+          <span><a href="./index.html" style="color:inherit;">Back to Overview</a> · <a href="mailto:yusu.kang@gmail.com" style="color:inherit;">yusu.kang@gmail.com</a></span>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
