@@ -684,13 +684,17 @@
               <span data-copy="en">3D Globe</span>
               <span data-copy="ko">3D 지구본</span>
             </button>
+            <button type="button" class="preset-btn" data-screen="cosmic" aria-pressed="false">
+              <span data-copy="en">Cosmic Board</span>
+              <span data-copy="ko">우주 게시판</span>
+            </button>
             <button type="button" class="preset-btn" data-screen="list" aria-pressed="false">
               <span data-copy="en">Stations</span>
               <span data-copy="ko">방송 목록</span>
             </button>
-            <button type="button" class="preset-btn" data-screen="nearby" aria-pressed="false">
-              <span data-copy="en">Nearby</span>
-              <span data-copy="ko">주변 탐색</span>
+            <button type="button" class="preset-btn" data-screen="settings" aria-pressed="false">
+              <span data-copy="en">Themes</span>
+              <span data-copy="ko">설정·테마</span>
             </button>
           </div>
         </div>
@@ -760,8 +764,13 @@
         <ul class="perm-list">
           <li>
             <code>INTERNET</code> —
-            <span data-copy="en">Direct connections to public Radio Browser mirrors, Open-Meteo (non-GPS weather), and user-selected radio streams.</span>
-            <span data-copy="ko">Radio Browser 공개 디렉터리, Open-Meteo(비-GPS 날씨) 및 사용자가 선택한 라디오 방송 스트림 직접 연결.</span>
+            <span data-copy="en">Direct connections to public Radio Browser mirrors, Open-Meteo (non-GPS weather), user-selected radio streams, optional Cosmic Board, and Google AdMob.</span>
+            <span data-copy="ko">Radio Browser 공개 디렉터리, Open-Meteo(비-GPS 날씨), 사용자 선택 라디오 스트림, 선택적 우주 게시판 및 Google AdMob 연결.</span>
+          </li>
+          <li>
+            <code>AD_ID</code> —
+            <span data-copy="en">Used by Google Mobile Ads SDK (AdMob) for banner ad delivery with UMP privacy consent controls.</span>
+            <span data-copy="ko">Google AdMob 하단 배너 광고 제공 및 성과 측정에 사용되며, UMP 개인정보 동의 설정을 지원합니다.</span>
           </li>
           <li>
             <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> —
@@ -777,12 +786,12 @@
 
         <div class="privacy-box">
           <h3>
-            <span data-copy="en">Zero Personal Data Collected</span>
-            <span data-copy="ko">개인정보 수집·추적 없음</span>
+            <span data-copy="en">No Accounts &amp; No GPS Tracking</span>
+            <span data-copy="ko">회원가입 · GPS 추적 없음</span>
           </h3>
           <p>
-            <span data-copy="en">No user accounts, no advertising ID, no analytics SDKs, and no GPS location permission. All favorites and passport stamps stay on your device.</span>
-            <span data-copy="ko">회원가입, 광고 ID, 분석 SDK, GPS 위치 권한이 전혀 없습니다. 즐겨찾기와 여권 스탬프는 오직 기기 내부에만 저장됩니다.</span>
+            <span data-copy="en">No user accounts and no GPS location permission. Favorites and passport stamps stay on your device; free usage is supported by Google AdMob banners with UMP consent controls and an optional anonymous Cosmic Board.</span>
+            <span data-copy="ko">회원가입과 GPS 위치 권한 없이 바로 사용할 수 있습니다. 즐겨찾기와 여권 스탬프는 기기 내부에 저장되며, 무료 운영을 위한 Google AdMob 배너(UMP 동의)와 선택적 익명 우주 게시판을 제공합니다.</span>
           </p>
           <a class="btn-solid" href="./privacy.html">
             <span data-copy="en">Full Privacy Policy (EN / KO)</span>
@@ -826,8 +835,17 @@
           srcEn: './screenshots/android-home-en.png',
           srcKo: './screenshots/android-home-ko.png'
         },
-        list: {
+        cosmic: {
           phaseClass: 'phase-twilight',
+          phaseEn: 'COSMIC BOARD · LIVE',
+          phaseKo: '우주 게시판 · 익명',
+          capEn: 'Anonymous Cosmic Board & One-Tap Shared Radio Tuning',
+          capKo: '위성·유성·UFO 우주 게시판 및 공유 방송국 바로 듣기',
+          srcEn: './screenshots/android-cosmic-en.png',
+          srcKo: './screenshots/android-cosmic-ko.png'
+        },
+        list: {
+          phaseClass: 'phase-day',
           phaseEn: 'STATIONS · EXPLORE',
           phaseKo: '방송국 · 국가 탐색',
           capEn: 'Browse Global Radio Stations by Country',
@@ -835,14 +853,14 @@
           srcEn: './screenshots/android-list-en.png',
           srcKo: './screenshots/android-list-ko.png'
         },
-        nearby: {
-          phaseClass: 'phase-day',
-          phaseEn: 'NEARBY · DISCOVER',
-          phaseKo: '주변 · 빠른 선국',
-          capEn: 'Discover Nearby Stations & Radio Passport',
-          capKo: '주변 방송국 탐색 및 라디오 여권 스탬프',
-          srcEn: './screenshots/android-nearby-en.png',
-          srcKo: './screenshots/android-nearby-ko.png'
+        settings: {
+          phaseClass: 'phase-night',
+          phaseEn: 'SETTINGS · THEMES',
+          phaseKo: '설정 · 컬러 테마',
+          capEn: 'Dark/Light/System Theme, Dynamic Color & 6 Accent Palettes',
+          capKo: '다크/라이트/시스템 테마, 다이나믹 컬러 및 6종 액센트 팔레트',
+          srcEn: './screenshots/android-settings-en.png',
+          srcKo: './screenshots/android-settings-ko.png'
         }
       };
 

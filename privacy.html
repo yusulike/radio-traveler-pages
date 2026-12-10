@@ -6,7 +6,7 @@
   <title>Privacy Policy · 개인정보처리방침 — Starlight Radio (별빛라디오)</title>
   <meta
     name="description"
-    content="Starlight Radio (com.windyflow.starlight) Privacy Policy and Android permission disclosure (Effective Date: 2026-12-05)."
+    content="Starlight Radio (com.windyflow.starlight) Privacy Policy and Android permission disclosure (Effective Date: 2026-12-11)."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -481,7 +481,7 @@
         <strong>NO ACCOUNTS · GOOGLE ADMOB</strong>
         <span class="pkg-line">com.windyflow.starlight</span>
         <span>DEVELOPER: WindyFlow</span><br />
-        <span>EFFECTIVE: 2026-12-05</span>
+        <span>EFFECTIVE: 2026-12-11</span>
       </div>
 
       <div class="toc-group" lang="en">
@@ -517,7 +517,7 @@
             <span>개인정보처리방침</span>
             <span>Package: <code>com.windyflow.starlight</code></span>
             <span>Developer: WindyFlow</span>
-            <span>Effective Date: 2026-12-05</span>
+            <span>Effective Date: 2026-12-11</span>
           </div>
           <nav class="lang-bar" aria-label="Jump to language section">
             <a href="#en">English Text (#en)</a>
@@ -526,21 +526,22 @@
         </header>
 
         <section id="en" lang="en">
-          <h2 id="en-1">1. Overview &amp; No Developer-Owned Data Collection</h2>
+          <h2 id="en-1">1. Overview &amp; Minimal Data Architecture</h2>
           <p>
             <strong>Starlight Radio</strong> (<code>com.windyflow.starlight</code>, developed by <strong>WindyFlow</strong>)
-            does not require user accounts or login and does not operate developer-owned analytics or backend servers.
-            The developer does not directly collect, store on developer servers, or sell personal information such as
-            your name, email address, precise GPS location, or contacts. To keep the app free, Starlight Radio displays
-            banner advertisements powered by <strong>Google AdMob</strong> as described in Section 3 below.
+            does not require user accounts or login, and does not directly collect, store, or sell personally identifiable
+            information such as your real name, email address, precise GPS location, or contacts.
+            Most preferences and listening records stay strictly on your device. To keep the app free, Starlight Radio displays
+            banner advertisements powered by <strong>Google AdMob</strong>, and offers an optional anonymous
+            <strong>Cosmic Board</strong> powered by <strong>Supabase</strong> as described in Section 3 below.
           </p>
 
           <h2 id="en-2">2. On-Device Local Storage</h2>
           <ul>
             <li>
               <strong>Preferences &amp; Listening History</strong>: Your favorite radio stations, recently played history,
-              custom stream URLs, UI language (<code>EN</code>/<code>KO</code>), theme, and globe auto-rotation preferences
-              are stored strictly on your device using Android Jetpack DataStore.
+              custom stream URLs, UI language (<code>EN</code>/<code>KO</code>), theme mode, accent color, globe auto-rotation
+              preferences, and locally hidden Cosmic Board message IDs are stored strictly on your device using Android Jetpack DataStore.
             </li>
             <li>
               <strong>World Radio Passport Stamps</strong>: Country entry stamps, visit counts, and great-circle flight routes
@@ -550,10 +551,18 @@
 
           <h2 id="en-3">3. Third-Party Services &amp; External Network Requests</h2>
           <p>
-            To stream live radio, display world context, and serve advertisements without a developer relay server,
-            the app communicates directly with the following third-party services:
+            To stream live radio, display world context, enable optional anonymous community notes, and serve advertisements,
+            the app communicates directly with the following services:
           </p>
           <ul>
+            <li>
+              <strong>Cosmic Board (Supabase)</strong>:
+              If you choose to post on the optional Cosmic Board, only the content you voluntarily submit—your short message
+              (up to 200 characters), an anonymous or custom alias, a coarse country code derived from device locale/timezone
+              (not GPS), and optionally the currently playing radio station—is transmitted to and stored on Supabase so other
+              listeners can view it. No user account, email, or device identifier is attached. You can report inappropriate
+              messages in-app; reported messages are immediately hidden on your device and subject to automated moderation.
+            </li>
             <li>
               <strong>Google AdMob (Google Mobile Ads SDK)</strong>:
               Starlight Radio displays banner ads via Google AdMob. Google and its advertising partners may collect
@@ -594,7 +603,7 @@
               <tr>
                 <td><code>INTERNET</code></td>
                 <td>All versions</td>
-                <td>Connects to Radio Browser mirrors, Open-Meteo weather API, user-selected live radio audio streams, and Google AdMob.</td>
+                <td>Connects to Radio Browser mirrors, Open-Meteo weather API, user-selected live radio audio streams, Supabase (optional Cosmic Board), and Google AdMob.</td>
               </tr>
               <tr>
                 <td><code>FOREGROUND_SERVICE</code><br /><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
@@ -639,20 +648,21 @@
         <hr class="section-divider" />
 
         <section id="ko" lang="ko">
-          <h2 id="ko-1">1. 개요 및 개발자 서버 개인정보 수집 없음 (한국어)</h2>
+          <h2 id="ko-1">1. 개요 및 최소 데이터 처리 원칙 (한국어)</h2>
           <p>
             <strong>별빛라디오 (Starlight Radio)</strong>(<code>com.windyflow.starlight</code>, 개발자 <strong>WindyFlow</strong>)는
-            회원 가입이나 로그인 기능을 제공하지 않으며, 개발자가 자체 운영하는 분석(Analytics) 도구 또는 백엔드 서버를 두지 않습니다.
-            개발자는 사용자의 이름, 이메일, 정밀 위치(GPS), 연락처 등의 개인정보를 직접 수집·외부 서버 저장·판매하지 않습니다.
-            다만 무료 서비스 운영을 위해 아래 제3항과 같이 <strong>Google AdMob</strong> 배너 광고가 표시됩니다.
+            회원 가입이나 로그인 기능을 제공하지 않으며, 사용자의 실명, 이메일, 정밀 위치(GPS), 연락처 등 개인을 식별할 수 있는 정보를
+            직접 수집·저장·판매하지 않습니다. 대부분의 설정과 청취 기록은 기기 내부에만 보관되며, 무료 서비스 운영을 위한
+            <strong>Google AdMob</strong> 배너 광고와 사용자가 선택적으로 참여하는 <strong>우주 게시판(Cosmic Board, Supabase)</strong>
+            익명 메시지 기능은 아래 제3항과 같이 투명하게 처리됩니다.
           </p>
 
           <h2 id="ko-2">2. 기기 내 로컬 저장 정보</h2>
           <ul>
             <li>
               <strong>앱 설정 및 청취 기록</strong>: 즐겨찾기 방송국, 최근 재생 목록, 사용자 추가 스트림 URL,
-              표시 언어(<code>EN</code>/<code>KO</code>), 테마 및 지구본 자동 회전 설정은
-              Android Jetpack DataStore를 통해 사용자 기기 내부에만 저장됩니다.
+              표시 언어(<code>EN</code>/<code>KO</code>), 테마 모드 및 액센트 컬러, 지구본 자동 회전 설정,
+              우주 게시판 숨김 처리 목록은 Android Jetpack DataStore를 통해 사용자 기기 내부에만 저장됩니다.
             </li>
             <li>
               <strong>라디오 여권 스탬프</strong>: 방송 청취를 통해 획득한 국가별 입국 스탬프, 방문 횟수,
@@ -662,9 +672,15 @@
 
           <h2 id="ko-3">3. 제3자 서비스 및 외부 네트워크 요청</h2>
           <p>
-            개발자 중계 서버 없이 라이브 라디오 재생, 현지 날씨 표시 및 광고 제공을 수행하기 위해, 앱은 아래 제3자 서비스와 직접 통신합니다.
+            라이브 라디오 재생, 현지 날씨 표시, 선택적 익명 우주 게시판 및 광고 제공을 위해 앱은 아래 서비스와 직접 통신합니다.
           </p>
           <ul>
+            <li>
+              <strong>우주 게시판 (Cosmic Board · Supabase)</strong>:
+              사용자가 우주 게시판에 글을 작성하는 경우에만 사용자가 직접 입력한 짧은 메시지(최대 200자), 익명 또는 사용자 지정 별칭,
+              기기 로케일/시간대 기반 국가 코드(GPS 미사용), 선택적으로 첨부한 방송국 정보가 Supabase에 저장되어 다른 청취자에게 표시됩니다.
+              계정·이메일·기기 식별자는 저장되지 않으며, 앱 내 신고 기능으로 부적절한 글을 즉시 로컬에서 숨기고 자동 모더레이션에 반영할 수 있습니다.
+            </li>
             <li>
               <strong>Google AdMob (Google Mobile Ads SDK)</strong>:
               본 앱은 Google AdMob을 통해 배너 광고를 표시합니다. Google 및 광고 파트너는 광고 게재, 성과 측정 및 부정행위 방지를 위해
@@ -702,7 +718,7 @@
               <tr>
                 <td><code>INTERNET</code></td>
                 <td>전체</td>
-                <td>Radio Browser 방송국 디렉터리, Open-Meteo 날씨 API, 사용자 선택 라이브 라디오 스트림 및 Google AdMob 연결에 사용합니다.</td>
+                <td>Radio Browser 방송국 디렉터리, Open-Meteo 날씨 API, 사용자 선택 라이브 라디오 스트림, Supabase(우주 게시판) 및 Google AdMob 연결에 사용합니다.</td>
               </tr>
               <tr>
                 <td><code>FOREGROUND_SERVICE</code><br /><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
@@ -745,7 +761,7 @@
         </section>
 
         <footer class="doc-footer">
-          <span>Effective Date: 2026-12-05 · Starlight Radio (WindyFlow)</span>
+          <span>Effective Date: 2026-12-11 · Starlight Radio (WindyFlow)</span>
           <span><a href="./index.html" style="color:inherit;">Back to Overview</a> · <a href="mailto:yusu.kang@gmail.com" style="color:inherit;">yusu.kang@gmail.com</a></span>
         </footer>
       </div>
